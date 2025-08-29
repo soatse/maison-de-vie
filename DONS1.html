@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Soutenez notre action !</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #e0c3fc 0%, #f6d365 100%);
+            overflow-x: hidden;
+        }
+        .background {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            z-index: 0;
+            background: linear-gradient(135deg, #e0c3fc 0%, #f6d365 100%);
+            overflow: hidden;
+        }
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.25;
+            animation: float 14s infinite linear;
+            background: radial-gradient(circle at 30% 30%, #fff 0%, #e0c3fc 100%);
+        }
+        .bubble:nth-child(1) { width: 120px; height: 120px; left: 10vw; top: 20vh; animation-delay: 0s;}
+        .bubble:nth-child(2) { width: 80px; height: 80px; left: 70vw; top: 10vh; animation-delay: 2s;}
+        .bubble:nth-child(3) { width: 100px; height: 100px; left: 50vw; top: 60vh; animation-delay: 4s;}
+        .bubble:nth-child(4) { width: 60px; height: 60px; left: 80vw; top: 70vh; animation-delay: 6s;}
+        .bubble:nth-child(5) { width: 140px; height: 140px; left: 20vw; top: 80vh; animation-delay: 8s;}
+        @keyframes float {
+            0% { transform: translateY(0) scale(1);}
+            50% { transform: translateY(-40px) scale(1.1);}
+            100% { transform: translateY(0) scale(1);}
+        }
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 420px;
+            margin: 70px auto 0 auto;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.13);
+            padding: 38px 28px 32px 28px;
+            text-align: center;
+            animation: fadeIn 1.2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+        .title {
+            color: #7b2ff2;
+            font-size: 2em;
+            margin-bottom: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            animation: pulse 1.5s infinite alternate;
+        }
+        @keyframes pulse {
+            to { color: #f6d365; text-shadow: 0 0 12px #f6d36588;}
+        }
+        .motivation {
+            font-size: 1.15em;
+            color: #444;
+            margin-bottom: 28px;
+            background: #f6f9ff;
+            border-radius: 8px;
+            padding: 12px 10px;
+            box-shadow: 0 2px 8px #e0c3fc33;
+            animation: fadeIn 2s;
+        }
+        .motivation span {
+            color: #7b2ff2;
+            font-weight: bold;
+        }
+        .paiement {
+            margin: 18px 0;
+            padding: 18px;
+            border-radius: 12px;
+            background: #f6f9ff;
+            font-size: 1.15em;
+            box-shadow: 0 2px 12px #e0c3fc33;
+            position: relative;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .paiement:hover {
+            transform: scale(1.04);
+            box-shadow: 0 4px 24px #e0c3fc66;
+        }
+        .mtn {
+            color: #fff;
+            background: linear-gradient(90deg, #7b2ff2 80%, #f6f9ff 100%);
+            margin-bottom: 16px;
+            border-left: 6px solid #7b2ff2;
+        }
+        .orange {
+            color: #fff;
+            background: linear-gradient(90deg, #f6d365 80%, #f6f9ff 100%);
+            border-left: 6px solid #f6d365;
+        }
+        .label {
+            font-weight: bold;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .fa-mobile-alt, .fa-money-bill-wave {
+            font-size: 1.2em;
+        }
+        .cta-btn {
+            margin-top: 32px;
+            padding: 14px 0;
+            width: 100%;
+            background: linear-gradient(90deg, #7b2ff2 60%, #f6d365 100%);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.15em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 8px #e0c3fc33;
+            transition: background 0.2s, transform 0.2s;
+            animation: fadeIn 2.2s;
+        }
+        .cta-btn:hover {
+            background: linear-gradient(90deg, #f6d365 60%, #7b2ff2 100%);
+            transform: scale(1.05);
+            box-shadow: 0 4px 24px #e0c3fc66;
+        }
+    </style>
+</head>
+<body>
+    <div class="background">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+    <div class="container">
+        <div class="title"><i class="fa-solid fa-heart"></i> Soutenez notre action !</div>
+        <div class="motivation">
+            Votre don fait la différence.<br>
+            Merci de contribuer à notre cause et d’apporter votre soutien.<br>
+            <span>Chaque geste compte !</span>
+        </div>
+        <div class="paiement mtn">
+            <span class="label"><i class="fa-brands fa-cc-mastercard"></i> MTN Mobile Money</span>
+            Numéro : <b>653849743</b><br>
+            Nom : <b>Soatse Mvogo</b>
+        </div>
+        <div class="paiement orange">
+            <span class="label"><i class="fa-brands fa-cc-visa"></i> Orange Money</span>
+            Numéro : <b>693765154</b><br>
+            Nom : <b>Soatse Mvogo</b>
+        </div>
+        <button class="cta-btn" onclick="alert('Merci pour votre générosité Dieu vous le rendra au centuple!')">
+            avez vous fait votre dons?
+        </button>
+    </div>
+</body>
+</html>

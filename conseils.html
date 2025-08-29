@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<style>
+body {
+ background: url(conseil3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+    .advice {
+    padding: 3rem 1rem;
+    text-align: center;
+    height: 100%;
+    width: 100%; 
+   margin: 0;
+    padding: 0;
+    opacity: 0.9;
+}
+
+.advice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.advice-card {
+    padding: 2rem;
+    border-radius: 5px;
+     background:white;
+       background: rgba(255,255,255,0.92); /* blanc semi-transparent */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.7);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Ajoute dans ton <style> */
+.btnpriere {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btnpriere:hover {
+    background: #c0392b;
+}
+.btn-retour {
+    position: fixed;
+    left: 20px;
+    top: 20px;
+    z-index: 1000;
+}
+</style>
+
+</head>
+<body>
+    
+    <!-- Section Conseils Bibliques -->
+    <section id="conseils" class="advice">
+         <a href="index.html" class="btnpriere  btn-retour">&#8592; Retour à l'accueil</a>
+        <h2 class="conseill">Conseils Bibliques</h2>
+    <div class="advice-grid">
+            <div class="advice-card">
+                <i class="fas fa-pray"></i>
+                <h3>Prière</h3>
+                <p>Apprenez à prier avec foi et persévérance.</p>
+                 <a href="Neuvaine-au-SaintEsprit.pdf" target="_blank" class="btnpriere">Lire</a>
+          </div>
+            <div class="advice-card">
+                <i class="fas fa-family"></i>
+                <h3>Famille</h3>
+                <p>Conseils pour une famille centrée sur Christ.</p>
+                 <a href="famille.html" target="_blank" class="btnpriere">Lire</a>
+            </div>
+            <div class="advice-card">
+                <i class="fas fa-cross"></i>
+                <h3>Épreuves</h3>
+                <p>Comment surmonter les difficultés avec Dieu.</p>
+                 <a href="epreuve.html" target="_blank" class="btnpriere">Lire</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
